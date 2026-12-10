@@ -1,6 +1,6 @@
-# 👑 8-Bit Kingdom
+# 👑 8-Bit Kingdom — Edição Aprimorada
 
-Um jogo de plataforma 2D clássico, estilo Mario, feito em **HTML, CSS e JavaScript puro** — sem nenhuma dependência. É só abrir e jogar. Versão noturna, com céu estrelado e lua.
+Um jogo de plataforma 2D clássico, estilo Mario, feito em **HTML, CSS e JavaScript puro** — sem nenhuma dependência. É só abrir e jogar.
 
 ## ▶️ Jogar
 
@@ -16,10 +16,12 @@ Ou abra o arquivo `index.html` direto no navegador.
 | Pular | `Espaço`, `↑` ou `W` |
 | Correr / Bola de fogo | `Shift`, `X` ou `Z` |
 | Pausar | `P` ou `Esc` |
-| Música | `M` |
+| Mudo | `M` |
 | No celular | Botões de toque na tela |
 
-- **2 fases:** 1-1 Planície dos Canos e 1-2 Ponte do Crepúsculo
+- **3 fases:** 1-1 Planície Ensolarada, 1-2 Ponte do Crepúsculo e 1-3 Castelo de Obsidiana
+- Chefão final: **King Drako**
+- Checkpoints, power-ups, moedas, recorde salvo no navegador e modo CRT (efeito de TV antiga)
 - Pule sobre os Goombits, chute os cascos dos Koopix, colete moedas e power-ups e conquiste a bandeira do castelo.
 - 3 vidas, 300 segundos por fase, música 8-bit feita com Web Audio.
 
